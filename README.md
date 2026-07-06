@@ -86,6 +86,4 @@ docker pull <registry>/<username>/bmi-calculator-app:latest
 
 Replace `<registry>` and `<username>` with your Docker registry path.
 
-## Notes
 
-This app runs purely in the browser and does not store user data. Use the BMI result as a general guide and consult a healthcare professional for personalized recommendations.
