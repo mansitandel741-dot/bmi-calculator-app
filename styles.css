@@ -5,9 +5,9 @@
   --surface-contrast: #14284d;
   --text: #e2e8f0;
   --subtext: #cbd5e1;
-  --accent: #22c55e;
-  --accent-strong: #16a34a;
-  --border: rgba(226, 232, 240, 0.12);
+  --accent: #7c3aed;
+  --accent-strong: #6d28d9;
+  --border: rgba(148, 163, 184, 0.16);
   --shadow: 0 20px 45px rgba(15, 23, 42, 0.3);
 }
 
@@ -19,7 +19,7 @@ body {
   margin: 0;
   min-height: 100vh;
   font-family: Inter, system-ui, sans-serif;
-  background: radial-gradient(circle at top, rgba(34, 197, 94, 0.15), transparent 35%), linear-gradient(180deg, #090e1f 0%, #08111f 100%);
+  background: radial-gradient(circle at top, rgba(124, 58, 237, 0.2), transparent 35%), linear-gradient(180deg, #090e1f 0%, #0f0e28 100%);
   color: var(--text);
 }
 
@@ -80,8 +80,8 @@ select {
 
 input:focus,
 select:focus {
-  border-color: rgba(34, 197, 94, 0.9);
-  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.12);
+  border-color: rgba(124, 58, 237, 0.9);
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.14);
 }
 
 .actions {
@@ -104,7 +104,7 @@ button {
   flex: 1;
   min-width: 160px;
   background: linear-gradient(135deg, var(--accent), var(--accent-strong));
-  color: #07100d;
+  color: #f9f5ff;
   transition: transform 180ms ease, filter 180ms ease;
 }
 
